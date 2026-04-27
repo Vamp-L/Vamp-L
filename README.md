@@ -1,18 +1,40 @@
-## Hey, I'm Vamp-L 👋
+# 👋 Hi, I'm Vamp-L
 
-🎯 Passionate about data, cybersecurity, and tech stuff  
-🧠 Currently learning: Python | Data Science | Cybersecurity  
-🚀 Exploring: GitHub Projects | Open Source  
-📫 Reach me on Discord: icedheart_8
+I'm an aspiring **Data Engineer** with hands-on experience in data processing, SQL, and Python.
+Currently working with real-world data in my professional role while building personal projects focused on data pipelines and transformation.
 
-> “Learning never exhausts the mind.” – Leonardo da Vinci
+---
 
-### 🔧 Tools & Tech
-- Python, SQL, Excel
-- Git & GitHub
-- VS Code, Jupyter Notebook
+## 🚀 Focus
 
-### 📊 Current Goals
-- Build personal data science projects
-- Contribute to open source
-- Grow into a Junior Data Science
+* Data Engineering
+* Data Processing & Transformation
+* Building End-to-End Data Pipelines
+
+---
+
+## 🛠️ Tech Stack
+
+* **Languages:** Python, SQL
+* **Tools:** PostgreSQL, Excel, Git
+* **Environment:** VS Code, Jupyter Notebook
+
+---
+
+## 📌 What I'm Doing
+
+* Building personal projects (data pipeline, data cleaning)
+* Improving SQL and data processing skills
+* Exploring real-world data problems
+
+---
+
+## 🎯 Current Goal
+
+Become a **job-ready Data Engineer** by building production-like data projects and strengthening fundamentals in data systems.
+
+---
+
+## 📫 Contact
+
+* Discord: icedehart_8
