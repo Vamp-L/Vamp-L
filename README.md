@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Vamp-L
+# Hi, I'm Vamp-L
 
 I'm an aspiring **Data Engineer** with hands-on experience in data processing, SQL, and Python.
 Currently working with real-world data in my professional role while building personal projects focused on data pipelines and transformation.
