@@ -8,7 +8,7 @@ Data Engineering enthusiast based in Indonesia, currently focusing on data pipel
 
 **Stack**
 - **Data & Databases:** Python, SQL, PostgreSQL
-- **Workflow & Tools:** Git, Excel *(ganti atau tambah sesuai tools di proyekmu)*
+- **Workflow & Tools:** 
 
 **Featured Work**
 - https://github.com/Vamp-L/dbt-databricks-medallion
