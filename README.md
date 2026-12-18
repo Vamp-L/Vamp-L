@@ -1,40 +1,18 @@
-# Hi, I'm Vamp-L
+### Hi, I'm Vamp-L
 
-I'm an aspiring **Data Engineer** with hands-on experience in data processing, SQL, and Python.
-Currently working with real-world data in my professional role while building personal projects focused on data pipelines and transformation.
+Data Engineering enthusiast based in Indonesia, currently focusing on data pipelines, SQL modeling, and analytical data workflows.
 
----
+**Currently working on**
+- Building end-to-end data pipelines from raw sources to structured warehouse tables
+- Practicing SQL data modeling, data cleaning, and workflow automation
 
-## 🚀 Focus
+**Stack**
+- **Data & Databases:** Python, SQL, PostgreSQL
+- **Workflow & Tools:** Git, Excel *(ganti atau tambah sesuai tools di proyekmu)*
 
-* Data Engineering
-* Data Processing & Transformation
-* Building End-to-End Data Pipelines
+**Featured Work**
+- https://github.com/Vamp-L/dbt-databricks-medallion
+- https://github.com/Vamp-L/aws-snowflake-dbt-pipeline
 
----
-
-## 🛠️ Tech Stack
-
-* **Languages:** Python, SQL
-* **Tools:** PostgreSQL, Excel, Git
-* **Environment:** VS Code, Jupyter Notebook
-
----
-
-## 📌 What I'm Doing
-
-* Building personal projects (data pipeline, data cleaning)
-* Improving SQL and data processing skills
-* Exploring real-world data problems
-
----
-
-## 🎯 Current Goal
-
-Become a **job-ready Data Engineer** by building production-like data projects and strengthening fundamentals in data systems.
-
----
-
-## 📫 Contact
-
-* Discord: icedehart_8
+**Contact**
+Discord: `icedehart_8` · [LinkedIn](https://www.linkedin.com/in/nurul-imam-76857b361/) · [Email](imamn3246@gmail.com)
